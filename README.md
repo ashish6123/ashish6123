@@ -41,7 +41,7 @@ I build with coding agents every day. My part is the design, the diagnosis and c
 
 ### Upstream contributions
 
-- **Kestra core fix, merged:** [stream `FilterItems` / `DeduplicateItems` records instead of loading the whole file into memory](https://github.com/kestra-io/kestra/pull/21997). Also merged: [unit tests for a UI widget](https://github.com/kestra-io/kestra/pull/21724) and a [benchmark regression gate blueprint](https://github.com/kestra-io/blueprints/pull/4831).
+- **Kestra core fix, merged:** [stream `FilterItems` / `DeduplicateItems` records instead of loading the whole file into memory](https://github.com/kestra-io/kestra/pull/21997). Also merged: [a fix so the monday.com plugin's board and column updates report each run's own ID](https://github.com/kestra-io/plugin-monday/pull/45), [unit tests for a UI widget](https://github.com/kestra-io/kestra/pull/21724) and a [benchmark regression gate blueprint](https://github.com/kestra-io/blueprints/pull/4831).
 - **Kubeflow SDK, three open pull requests:** [GPU passthrough for the container backend](https://github.com/kubeflow/sdk/pull/973), [loading runtimes from Windows paths](https://github.com/kubeflow/sdk/pull/985) and [quoting TorchTune dataset overrides](https://github.com/kubeflow/sdk/pull/989).
 
 [![Kestra contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
