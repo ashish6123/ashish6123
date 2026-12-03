@@ -45,6 +45,7 @@ I build with coding agents every day. My part is the design, the diagnosis and c
 - **Kubeflow SDK, three open pull requests:** [GPU passthrough for the container backend](https://github.com/kubeflow/sdk/pull/973), [loading runtimes from Windows paths](https://github.com/kubeflow/sdk/pull/985) and [quoting TorchTune dataset overrides](https://github.com/kubeflow/sdk/pull/989).
 
 [![Kestra contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+[![plugin-monday contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--MONDAY-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
 ### Toolbox
 
