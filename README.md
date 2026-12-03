@@ -26,7 +26,7 @@ I build with coding agents every day. My part is the design, the diagnosis and c
 ### Now
 
 - **Infivector, FDE intern (Jul 2026 to now).** Two-person team with the founder, so I own work end to end:
-  - **AION**, an enterprise LLM gateway: backend fixes, plus the benchmarking and acceptance-testing harness used in customer pilots. Public examples: [budget retry fix](https://github.com/ShubhamDX/aion/pull/19), [Bedrock response parsing](https://github.com/ShubhamDX/aion/pull/21), [budget tests](https://github.com/ShubhamDX/aion/pull/33).
+  - **AION**, an enterprise LLM gateway: backend fixes, plus the benchmarking and acceptance-testing harness. Public examples: [budget retry fix](https://github.com/ShubhamDX/aion/pull/19), [Bedrock response parsing](https://github.com/ShubhamDX/aion/pull/21), [budget tests](https://github.com/ShubhamDX/aion/pull/33).
   - **Conduit**, a desktop app that runs and manages coding agents: Windows support, agent adapters, connectors and status reporting. The repository is private.
 - Final year of a BS in Computer Science and Data Analytics at **IIT Patna** (CPI 8.88).
 
@@ -49,7 +49,7 @@ I build with coding agents every day. My part is the design, the diagnosis and c
 
 ### Toolbox
 
-**Languages:** Python · TypeScript · SQL · Go
+**Languages:** Python · TypeScript · SQL
 **AI:** Claude and Gemini APIs · Google ADK · Groq · Hugging Face · LLM gateways and routing · evals and benchmarking
 **Backend:** FastAPI · PostgreSQL · Supabase · Next.js · PayPal and Razorpay (test mode) · Cloud Run · Render · Vercel
 
